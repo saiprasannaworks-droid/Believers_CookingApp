@@ -2,7 +2,7 @@
 export const API_BASE_URL = "https://www.themealdb.com/api/json/v1/1";
 
 // App branding
-export const APP_NAME = "Believers Cooking";
+export const APP_NAME = "RecipeVerse";
 
 // Fallback assets and messages
 export const FALLBACK_RECIPE_IMAGE =
