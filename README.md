@@ -1,6 +1,6 @@
-# Believers Cooking
+# RECIPE VERSE
 
-Believers Cooking is a responsive recipe application built with React, Vite, Tailwind CSS, and TheMealDB API. The application allows users to explore meals, search recipes, apply filters, open full recipe details, and save favorite recipes locally for later access.
+RecipeVerse is a responsive recipe application built with React, Vite, Tailwind CSS, and TheMealDB API. The application allows users to explore meals, search recipes, apply filters, open full recipe details, and save favorite recipes locally for later access.
 
 This project focuses on building a polished and user-friendly recipe browsing experience while following a clean React project structure and modern frontend development practices.
 
@@ -33,7 +33,7 @@ Users often need a quick way to:
 - view full cooking instructions
 - save recipes they want to revisit later
 
-Believers Cooking solves this by bringing those features together in a clean single-page frontend application.
+RecipeVerse solves this by bringing those features together in a clean single-page frontend application.
 
 ---
 
