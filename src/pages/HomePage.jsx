@@ -314,7 +314,7 @@ function HomePage() {
           <div className="overflow-hidden rounded-[2rem] border border-orange-200/60 bg-gradient-to-br from-orange-500 via-amber-500 to-yellow-500 px-6 py-10 text-white shadow-xl sm:px-8 sm:py-12 lg:px-10 lg:py-14">
             <div className="max-w-4xl">
               <p className="inline-flex rounded-full bg-white/15 px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-orange-50 ring-1 ring-white/20">
-                Believers Cooking
+                RecipeVerse
               </p>
 
               <h1 className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl xl:text-6xl">
